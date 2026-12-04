@@ -14,3 +14,5 @@ jobs:
         with:
           node-version: '22'
       - run: node --test tests/water-effects.test.cjs
+      - name: Validate static asset security exclusions
+        run: node --test tests/asset-exclusion.test.cjs
