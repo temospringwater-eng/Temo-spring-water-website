@@ -1,0 +1,18 @@
+# Never publish repository metadata or local tooling
+.git/
+.github/
+.wrangler/
+.qa-dryrun/
+premium-qa-screenshots/
+tests/
+node_modules/
+wrangler.jsonc
+.assetsignore
+.env
+.env.*
+*.log
+README.md
+TEMO_OFFLINE_PREVIEW.md
+WATER_ANIMATION_QA.md
+WATER_ANIMATION_RELEASE_GATE.md
+WATER_ANIMATION_SEO_A11Y_AUDIT.md
